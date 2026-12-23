@@ -27,8 +27,8 @@ dart tool/package.dart macos --arch amd64  # the Intel package, on an Apple Sili
 dart tool/package.dart linux --dry-run --arch arm64   # names and steps only, any platform
 ```
 
-Artifacts land in `dist/` as `FlClash-<version>-<os>-<arch>[-<form>].<ext>`, with `manifest.json` and
-`FlClash-<version>-SHA256SUMS`; see Packaging in `architecture.md`.
+Artifacts land in `dist/` as `ZsqClash-<version>-<os>-<arch>[-<form>].<ext>`, with `manifest.json` and
+`ZsqClash-<version>-SHA256SUMS`; see Packaging in `architecture.md`.
 
 The desktop Concord core and the Rust helper build automatically: Flutter runs
 `plugins/setup/hook/build.dart` on every `flutter build` and `flutter test`,
